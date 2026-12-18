@@ -1,0 +1,21 @@
+/* Mise en page générale */
+body { font-family: "Segoe UI", Arial, sans-serif; margin: 0; background: #fff; color: #222; }
+main { max-width: 800px; margin: 40px auto; padding: 0 16px; }
+/* Tableau des personnes */
+table { width: 100%; border-collapse: collapse; }
+th { background: #0a7ebc; color: #fff; }
+th, td { border: 1px solid #ddd; padding: 10px; }
+td:first-child, td:last-child { text-align: center; }
+/* Ligne de résumé */
+.resume { display: flex; justify-content: space-between; background: #eee; padding: 10px; margin-top: 0; }
+/* Barre de boutons */
+nav { display: flex; justify-content: flex-end; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+.btn { border: 0; padding: 9px 14px; color: #fff; font: bold 14px sans-serif; text-decoration: none; cursor: pointer; }
+.console { background: #b8860b; }
+.supprimer { background: #e00; }
+.modifier { background: #000; }
+.ajouter { background: #008a00; }
+/* Formulaires et affichage JSON */
+label { display: block; margin-top: 12px; }
+input { width: 100%; box-sizing: border-box; padding: 8px; }
+pre { background: #f4f4f4; padding: 12px; overflow-x: auto; }
